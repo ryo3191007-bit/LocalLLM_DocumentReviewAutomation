@@ -22,6 +22,5 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: CI Test
-        run: |
-          echo "GitHub Actions 接続成功"
+      - name: Run CI Agent
+        run: python -m skills.agent
