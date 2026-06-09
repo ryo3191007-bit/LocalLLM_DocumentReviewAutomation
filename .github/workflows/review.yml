@@ -1,31 +1,27 @@
 name: Document Review CI
 
 on:
-push:
-branches:
-- master
+  push:
+    branches:
+      - master
 
-pull_request:
-branches:
-- master
+  pull_request:
+    branches:
+      - master
 
 jobs:
-review:
+  review:
+    runs-on: ubuntu-latest
 
-```
-runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
-steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-  - name: Checkout
-    uses: actions/checkout@v4
-
-  - name: Setup Python
-    uses: actions/setup-python@v5
-    with:
-      python-version: "3.11"
-
-  - name: CI Test
-    run: |
-      echo "GitHub Actions 接続成功"
-```
+      - name: CI Test
+        run: |
+          echo "GitHub Actions 接続成功"
