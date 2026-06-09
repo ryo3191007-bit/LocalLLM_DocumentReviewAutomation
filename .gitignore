@@ -1,0 +1,22 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+
+# Output
+
+output/*.json
+
+# Logs
+
+logs/*
+
+# VSCode
+
+.vscode/
+
+# OS
+
+.DS_Store
+Thumbs.db
