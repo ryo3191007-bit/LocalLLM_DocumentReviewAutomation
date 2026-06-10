@@ -7,8 +7,11 @@ from skills.ollama_agent import ask_llm
 from config.settings import CI_THRESHOLD
 
 
-user_input = input("指示を入力してください: ")
-
+if len(sys.argv) > 1:
+    user_input = sys.argv[1]
+else:
+    user_input = "このフォルダのmd全部レビューして"
+    
 # =========================
 # ① フォルダ横断レビュー
 # =========================
